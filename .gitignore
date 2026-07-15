@@ -1,0 +1,17 @@
+# Virtual environment
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Generated data
+data/processed/
+data/cropped/
+
+# OS
+.DS_Store
+Thumbs.db
